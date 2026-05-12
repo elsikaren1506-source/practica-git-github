@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #1e1e2f;
+  background: #f0f2f5; 
   display: flex;
   justify-content: center;
   align-items: center;
@@ -11,8 +11,9 @@ body {
 .container {
   background: white;
   padding: 30px;
-  border-radius: 10px;
+  border-radius: 15px; 
   text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
 }
 
 button {
